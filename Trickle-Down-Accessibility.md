@@ -11,7 +11,7 @@ You can also download the files:
 * [Trickle Down Accessibility (.pdf)](https://github.com/jamalmazrui/CSUNATC18docs/files/1846150/trickle-down-a11y.pdf)
 * [Trickle Down Accessibility Keynote (.zip)](https://github.com/jamalmazrui/CSUNATC18docs/files/1846153/trickle-down-a11y.zip)
 
-## Summary 
+## Summary- [blog version of summary](http://www.last-child.com/trickle-down-a11y-csun/) 
 
 Trickle Down Economics[1] suggests economic growth benefits all members of society. The focus is on tax benefits for corporations and the higher income population, as they have the potential for making larger impacts in economic growth. Providing financial incentives to this population will, in theory, eventually result in higher prosperity for all.
 
@@ -57,7 +57,7 @@ Data accuracy is critical for some applications, such as Intuit’s QuickBooks a
 
 Research by Ricardo Baeza-Yates, Yahoo Labs, and Luz Rello, Carnegie Mellon University, on font type, size, and line-height discovered design patterns that helped and hindered the comprehension of content text heavy web sites[7][8]. There’s a lot of information surrounding dyslexic support, but actual user studies allowed them to quantify what factors can actually improve readability.
 
-### Summary - [blog version of proposal](http://www.last-child.com/trickle-down-a11y-csun/)
+### Summary 
 
 Supporting the blind and low-vision population is a key element of building accessible products. It’s important to realize the work done towards this aspect of accessibility doesn’t necessarily improve the usability for other customers with different disabilities. Expanding your scope will lead to better products and increased innovation. This presentation explores these opportunities.
 
