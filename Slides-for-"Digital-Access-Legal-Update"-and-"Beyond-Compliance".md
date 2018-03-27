@@ -1,4 +1,4 @@
-`[This is posted on behalf of Leiney Feingold]`
+`[This is posted on behalf of Lainey Feingold]`
 
 [Digital Accessibility Legal Update](https://1drv.ms/p/s!AuTlimej1NL1e2LnO-cSI7aqiF4)
 
