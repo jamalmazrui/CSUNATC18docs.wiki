@@ -1,6 +1,6 @@
 For efficient accessibility, the shared documents are periodically collected and made available as follows:
 
-- [A Pilot Study of Computer Auto-Personalization at American Job Centers.pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/A Pilot Study of Computer Auto-Personalization at American Job Centers.pptx)
+- [A Pilot Study of Computer Auto-Personalization at American Job Centers.pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/A%20Pilot%20Study%20of%20Computer%20Auto-Personalization%20at%20American%20Job%20Centers.pptx)
 
 - [A11Y Matters - Effective UX Design Includes Accessibility.pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/A11Y Matters - Effective UX Design Includes Accessibility.pptx)
 
