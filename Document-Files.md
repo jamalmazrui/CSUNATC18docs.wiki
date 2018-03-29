@@ -10,7 +10,7 @@ For efficient accessibility, the shared documents are periodically collected and
 
 - [Accessibility Crash Course - Web A11y Basics Applied.pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/Accessibility%20Crash%20Course%20-%20Web%20A11y%20Basics%20Applied.pptx)
 
-- [Accessibility in the Virtual - Augmented Reality Space.pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/Accessibility%20in%20the%20Virtual%20-%20Augmented%20Reality%20Space.pptx)
+- [Accessibility in the Virtual-Augmented Reality Space.pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/Accessibility%20in%20the%20Virtual-Augmented%20Reality%20Space.pptx)
 
 - [Accessibility Testing in Continuous Delivery Environments.pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/Accessibility%20Testing%20in%20Continuous%20Delivery%20Environments.pptx)
 
@@ -36,7 +36,7 @@ For efficient accessibility, the shared documents are periodically collected and
 
 - [Innovative Accessibility Design for Hardware with Closed Functionality.pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/Innovative%20Accessibility%20Design%20for%20Hardware%20with%20Closed%20Functionality.pptx)
 
-- [ipads-for-students-with-visual-impairments.pdf](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/ipads-for-students-with-visual-impairments.pdf)
+- [iPads for Students with Visual Impairments.pdf](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/iPads%20for%
 
 - [It's More Than High Contrast - Designing For Users With Low Vision.pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/It's%20More%20Than%20High%20Contrast%20-%20Designing%20For%20Users%20With%20Low%20Vision.pptx)
 
