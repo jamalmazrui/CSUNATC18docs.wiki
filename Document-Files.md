@@ -36,7 +36,7 @@ For efficient accessibility, the shared documents are periodically collected and
 
 - [Innovative Accessibility Design for Hardware with Closed Functionality.pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/Innovative%20Accessibility%20Design%20for%20Hardware%20with%20Closed%20Functionality.pptx)
 
-- [iPads for Students with Visual Impairments.pdf](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/iPads%20for%
+- [iPads for Students with Visual Impairments.pdf](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/iPads%20for%20Students%20with%20Visual%20Impairments.pdf)
 
 - [It's More Than High Contrast - Designing For Users With Low Vision.pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/It's%20More%20Than%20High%20Contrast%20-%20Designing%20For%20Users%20With%20Low%20Vision.pptx)
 
