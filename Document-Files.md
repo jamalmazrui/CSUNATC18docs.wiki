@@ -1,4 +1,3 @@
-
 For efficient access to slide content, documents shared by CSUN speakers are periodically collected and posted as follows:
 
 - [A Pilot Study of Computer Auto-Personalization at American Job Centers.pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/A%20Pilot%20Study%20of%20Computer%20Auto-Personalization%20at%20American%20Job%20Centers.pptx)
@@ -43,7 +42,7 @@ For efficient access to slide content, documents shared by CSUN speakers are per
 - [How to Train Colleagues in Accessibility.pdf](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/How%20to%20Train%20Colleagues%20in%20Accessibility.pdf)
 - [Idea Sparks that Ignite a Digital Accessibility Strategy.pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/Idea%20Sparks%20that%20Ignite%20a%20Digital%20Accessibility%20Strategy.pptx)
 - [Improving Accessibility Through Process, Style Guide and Pattern Library.pdf](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/Improving%20Accessibility%20Through%20Process,%20Style%20Guide%20and%20Pattern%20Library.pdf)
-- [In God We Trust, All Others Bring Data (Part Deux) - A review of hard data in the digital accessibility industry and how to collect and analyze that data.pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/In God We Trust, All Others Bring Data (Part Deux)%20-%20A%20review%20of%20hard%20data%20in%20the%20digital%20accessibility%20industry%20and%20how%20to%20collect%20and%20analyze%20that%20data.pptx)
+- [In God We Trust, All Others Bring Data (Part Deux) - A review of hard data in the digital accessibility industry and how to collect and analyze that data.pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/In%20God%20We%20Trust,%20All%20Others%20Bring%20Data%20(Part%20Deux)%20-%20A%20review%20of%20hard%20data%20in%20the%20digital%20accessibility%20industry%20and%20how%20to%20collect%20and%20analyze%20that%20data.pptx)
 - [Inclusive Design for Deaf and Hard of Hearing using AI in a Scalable Way.pdf](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/Inclusive%20Design%20for%20Deaf%20and%20Hard%20of%20Hearing%20using%20AI%20in%20a%20Scalable%20Way.pdf)
 - [Innovative Accessibility Design for Hardware with Closed Functionality.pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/Innovative%20Accessibility%20Design%20for%20Hardware%20with%20Closed%20Functionality.pptx)
 - [Interactive Map Accessibility.pdf](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/Interactive%20Map%20Accessibility.pdf)
