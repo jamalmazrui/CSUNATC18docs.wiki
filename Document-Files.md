@@ -34,6 +34,7 @@ For efficient access to slide content, documents shared by CSUN speakers are per
 - [Designing Wireframes and Copy for Web and Mobile Accessibility.pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/Designing%20Wireframes%20and%20Copy%20for%20Web%20and%20Mobile%20Accessibility.pptx)
 - [Develop, Test, Deploy - Accessible Templates for an Entire State.pdf](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/Develop,%20Test,%20Deploy%20-%20Accessible%20Templates%20for%20an%20Entire%20State.pdf)
 - [Digital Accessibility Legal Update.pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/Digital%20Accessibility%20Legal%20Update.pptx)
+- [EPUB Creation Tools Comparison - A Guide for the Rest of Us.pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/EPUB%20Creation%20Tools%20Comparison%20-%20A%20Guide%20for%20the%20Rest%20of%20Us.pptx)
 - [Easily create accessible documents and communications with Office 365.pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/Easily%20create%20accessible%20documents%20and%20communications%20with%20Office%20365.pptx)
 - [Everything I Know About Accessibility I Learned from Stack Overflow.pdf](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/Everything%20I%20Know%20About%20Accessibility%20I%20Learned%20from%20Stack%20Overflow.pdf)
 - [Exploring Ways to Automate Image Description Production for STEM.pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/Exploring%20Ways%20to%20Automate%20Image%20Description%20Production%20for%20STEM.pptx)
