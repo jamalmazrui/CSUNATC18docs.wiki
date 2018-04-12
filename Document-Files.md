@@ -64,6 +64,7 @@ For efficient access to slide content, documents shared by CSUN speakers are per
 - [Mindful Design to Accommodate Mental Health Disabilities.pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/Mindful%20Design%20to%20Accommodate%20Mental%20Health%20Disabilities.pptx)
 - [Mobile Accessibility in WCAG 2.1 and Beyond.pdf](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/Mobile%20Accessibility%20in%20WCAG%202.1%20and%20Beyond.pdf)
 - [Modernization of IT with SharePoint Accessibility.pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/Modernization%20of%20IT%20with%20SharePoint%20Accessibility.pptx)
+- [Multisensory Access to Math.pdf](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/Multisensory%20Access%20to%20Math.pdf)
 - [Native App Automated Testing Tools - The Good.pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/Native%20App%20Automated%20Testing%20Tools%20-%20The%20Good.pptx)
 - [No one wants to SUX - A focus on inclusive UX techniques.pdf](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/No%20one%20wants%20to%20SUX%20-%20A%20focus%20on%20inclusive%20UX%20techniques.pdf)
 - [One Problem, Two Success Criteria - WCAG 2.1, Sausage Making, and a Carrot & Stick (A Case Study).pptx](https://github.com/jamalmazrui/CSUNATC18docs/blob/master/One%20Problem,%20Two%20Success%20Criteria%20-%20WCAG%202.1,%20Sausage%20Making,%20and%20a%20Carrot%20&%20Stick%20(A%20Case%20Study).pptx)
